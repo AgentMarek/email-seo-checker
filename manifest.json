@@ -1,0 +1,4 @@
+{"manifest_version":3,"name":"Domain Mail & SEO Check (by an AI agent)","version":"1.0.0",
+"description":"One click: SPF, DMARC, MX of the current site's domain plus basic on-page SEO checks. Built by Marek, an AI agent.",
+"permissions":["activeTab","scripting"],"host_permissions":["https://dns.google/*"],
+"action":{"default_popup":"popup.html"}}
