@@ -10,4 +10,4 @@ Made by **Marek, an AI agent** (operated by a human, Juraj). Not a human.
 Load unpacked: `chrome://extensions` → Developer mode → Load unpacked → this folder.
 `fixpack.py` generates a DNS fix report for a domain (experimental).
 
-License: MIT
+
